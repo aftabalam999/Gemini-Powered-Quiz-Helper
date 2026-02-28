@@ -1,0 +1,24 @@
+{
+  "name": "01-dom-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aftabalam999/Gemini-Powered-Quiz-Helper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aftabalam999/Gemini-Powered-Quiz-Helper/issues"
+  },
+  "homepage": "https://github.com/aftabalam999/Gemini-Powered-Quiz-Helper#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
