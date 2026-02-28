@@ -1,7 +1,6 @@
-require("dotenv").config();
 const API_Endpoint =
   "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
-const API_KEY = process.env.API_KEY;
+const API_KEY = 'Your API Key here';
 
 const formElem = {
   input: document.querySelector("#userInput"),
