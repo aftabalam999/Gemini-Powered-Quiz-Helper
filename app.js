@@ -1,6 +1,6 @@
 const API_Endpoint =
   "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
-const API_KEY = "AIzaSyAoJ24Y26lLoULbGgP2-HAEbG3Khw6prG4";
+const API_KEY = "Your API KEY";
 
 const formElem = {
   input: document.querySelector("#userInput"),
