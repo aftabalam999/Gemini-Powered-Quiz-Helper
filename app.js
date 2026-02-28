@@ -1,6 +1,6 @@
 const API_Endpoint =
   "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
-const API_KEY = 'Your API Key here';
+const API_KEY = "AIzaSyAoJ24Y26lLoULbGgP2-HAEbG3Khw6prG4";
 
 const formElem = {
   input: document.querySelector("#userInput"),
@@ -9,8 +9,7 @@ const formElem = {
 
 const ShowAnswer = document.querySelector("#showAnswer");
 
-formElem.submitBtn.addEventListener("click", async (e) => {
-
+formElem.submitBtn.addEventListener("click", async () => {
   if (!formElem.input.value.trim()) return;
   formElem.submitBtn.classList.add("disabled");
   ShowAnswer.innerHTML = "Wait! Your answer is cooking...";
@@ -18,7 +17,6 @@ formElem.submitBtn.addEventListener("click", async (e) => {
   const question = `What is ${formElem.input.value.trim()}. Give the answer in simple and it can understand easily.`;
 
   try {
-
     const response = await callGeminiAPI(question);
 
     if (response.error) {
@@ -39,16 +37,13 @@ formElem.submitBtn.addEventListener("click", async (e) => {
     ShowAnswer.innerHTML = `${data
       .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
       .replace(/\n/g, "<br>")}`;
-
   } catch (error) {
     ShowAnswer.innerHTML = "Something went wrong.";
-
   } finally {
     formElem.input.value = "";
     formElem.submitBtn.classList.remove("disabled");
   }
 });
-
 
 const callGeminiAPI = async (question) => {
   const url = `${API_Endpoint}?key=${API_KEY}`;
@@ -78,7 +73,6 @@ const callGeminiAPI = async (question) => {
     const data = await response.json();
     console.log(data);
     return data;
-
   } catch (error) {
     console.error("Error calling Gemini API:", error);
   }
